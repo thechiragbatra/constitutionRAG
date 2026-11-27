@@ -1,14 +1,4 @@
-"""Stage 5: FastAPI backend — single source of truth.
 
-Endpoints:
-  POST   /api/ask          - question + config overrides -> answer + citations
-  GET    /api/article/{n}  - exact Article text
-  GET    /api/config       - current configuration
-  GET    /api/health       - service status
-
-Loads indexes once at startup. Imports heavy ML deps lazily so the same file
-can be deployed on Vercel (serverless) and run locally.
-"""
 
 from __future__ import annotations
 
